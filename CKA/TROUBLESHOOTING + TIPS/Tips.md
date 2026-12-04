@@ -19,15 +19,7 @@ Dans la doc utiliser `Upgrading kubadm clusters`
 
 ---
 
-## `-2-` HELP
- kubectl ARGUMENT FLAG -h pour help
-
-- Exemple role
-````
-kubectl create role -h | less
-````
-
-## `-3-` !!! EDITION DE CONFIGURATION !!!
+## `-2-` !!! EDITION DE CONFIGURATION !!!
 - Un bon reflexe à prendre tout de suite
 
 === COMBO ===
@@ -42,12 +34,12 @@ COMMANDE --dry-run=client -o yaml > fichier.yaml
 kubectl apply -f fichier.yaml
 ````
 
-## `-4-` Pour voir ce que est disponible sur l'API
+## `-3-` Pour voir ce que est disponible sur l'API
 ````
 kubectl api-resources 
 ````
 
-## `-5-` COMMANDE AIDE
+## `-4-` COMMANDE AIDE
 
 - **--help**, utilisable a la fin d'une commande ou l'on ne trouve plus la syntaxe ou les options
 === Exemlple ===
