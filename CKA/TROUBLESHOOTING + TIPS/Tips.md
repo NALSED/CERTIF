@@ -47,6 +47,16 @@ kubectl apply -f fichier.yaml
 kubectl api-resources 
 ````
 
+## `-5-` COMMANDE AIDE
+
+- **--help**, utilisable a la fin d'une commande ou l'on ne trouve plus la syntaxe ou les options
+=== Exemlple ===
+````
+kubectl create --help
+````
+
+- **kubectl api-resources** donne toutes les resources api d'un cluster k8s
+
 ## `-5-` Filter Sortie
 - filtre sur les champs de l'objet k8s (métadonnées, état)
 ````
