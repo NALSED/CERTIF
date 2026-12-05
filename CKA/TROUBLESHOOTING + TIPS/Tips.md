@@ -54,3 +54,8 @@ kubectl create --help
 ````
 --field-selector
 ````
+
+## `-6-` trouver le / les ingress controler
+````
+kubectl get ingressclass
+````
