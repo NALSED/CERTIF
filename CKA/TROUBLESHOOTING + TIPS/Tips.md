@@ -59,3 +59,10 @@ kubectl create --help
 ````
 kubectl get ingressclass
 ````
+
+## `-7-` Ne pas avoir a copier coller le jour de l'exam
+````
+cat > gateway.yaml <<'EOF'
+(Ctrl+Shift+V ici)
+EOF
+````
