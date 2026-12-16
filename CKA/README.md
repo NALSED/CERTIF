@@ -201,20 +201,20 @@ Ce document suit **exactement** l'ordre des leçons du cours. Chaque leçon list
 
 ---
 
-## 🟥 Leçon 9 — Managing Application Access
+## 🟩 Leçon 9 — Managing Application Access
 **67 min** — *la leçon la plus longue en contenu* · *Learning objectives (47s)*
 
-🟥 **9.1** — Exploring Kubernetes Networking *(6m35)* — une IP par Pod, réseau plat, pas de NAT entre Pods  
-🟥 **9.2** — Understanding Network Plugins *(2m51)* — rôle du CNI  
-🟥 **9.3** — Using Services to Access Applications *(4m19)* — `ClusterIP`, `NodePort` (30000-32767), `LoadBalancer`, `ExternalName`, headless ; `port` vs `targetPort` vs `nodePort` ; **`kubectl get endpoints`**  
-🟥 **9.4** — Running an Ingress Controller *(10m48)* — installation `ingress-nginx`, `IngressClass`  
-🟥 **9.5** — Configuring Ingress *(7m21)* — `ingressClassName`, `host`, `http.paths`, `pathType` (`Exact` / `Prefix`)  
-🟥 **9.6** — Port Forwarding *(2m19)* — `kubectl port-forward svc/<x> 8080:80`  
-🟥 **9.7** — Understanding Gateway API *(3m39)* — séparation des rôles : Gateway (infra) ≠ HTTPRoute (application)  
-🟥 **9.8** — Configuring Gateway API *(4m04)* — installation des CRD, `GatewayClass`, `Gateway`, `listeners`  
-🟥 **9.9** — Gateway API to Provide Access *(10m06)* — `HTTPRoute`, `parentRefs`, `hostnames`, `rules.matches`, `backendRefs`  
-🟥 **9.10** — Gateway API for TLS Access *(10m16)* — terminaison TLS, Secret `tls`  
-🟥 **Lab** — Managing Networking *(22s + 3m52 solution)*
+🟩 **9.1** — Exploring Kubernetes Networking *(6m35)* — une IP par Pod, réseau plat, pas de NAT entre Pods  
+🟩 **9.2** — Understanding Network Plugins *(2m51)* — rôle du CNI  
+🟦 **9.3** — Using Services to Access Applications *(4m19)* — `ClusterIP`, `NodePort` (30000-32767), `LoadBalancer`, `ExternalName`, headless ; `port` vs `targetPort` vs `nodePort` ; **`kubectl get endpoints`**  
+🟩 **9.4** — Running an Ingress Controller *(10m48)* — installation `ingress-nginx`, `IngressClass`  
+🟩 **9.5** — Configuring Ingress *(7m21)* — `ingressClassName`, `host`, `http.paths`, `pathType` (`Exact` / `Prefix`)  
+🟦 **9.6** — Port Forwarding *(2m19)* — `kubectl port-forward svc/<x> 8080:80`  
+🟦 **9.7** — Understanding Gateway API *(3m39)* — séparation des rôles : Gateway (infra) ≠ HTTPRoute (application)  
+🟩 **9.8** — Configuring Gateway API *(4m04)* — installation des CRD, `GatewayClass`, `Gateway`, `listeners`  
+🟩 **9.9** — Gateway API to Provide Access *(10m06)* — `HTTPRoute`, `parentRefs`, `hostnames`, `rules.matches`, `backendRefs`  
+🟩 **9.10** — Gateway API for TLS Access *(10m16)* — terminaison TLS, Secret `tls`  
+🟩 **Lab** — Managing Networking *(22s + 3m52 solution)*
 
 ✅ **Validé quand :** face à un Service qui ne répond pas, ton **premier réflexe** est `kubectl get endpoints` — et tu exposes la même app via Ingress **et** via Gateway API.
 
@@ -222,10 +222,10 @@ Ce document suit **exactement** l'ordre des leçons du cours. Chaque leçon list
 
 ---
 
-## 🟥 Leçon 10 — Networking
+## 🟨 Leçon 10 — Networking
 **34 min** · *Learning objectives (39s)*
 
-🟥 **10.1** — Managing the CNI and Network Plugins *(3m59)* — `/etc/cni/net.d`, `/opt/cni/bin`, un seul plugin actif  
+🟨 **10.1** — Managing the CNI and Network Plugins *(3m59)* — `/etc/cni/net.d`, `/opt/cni/bin`, un seul plugin actif  
 🟥 **10.2** — Service Auto Registration and Kubernetes DNS *(6m27)* — `<svc>.<ns>.svc.cluster.local`, `/etc/resolv.conf`, `ndots:5`  
 🟥 **10.3** — NetworkPolicies Between Pods *(6m04)* — tout est autorisé par défaut ; `policyTypes`, `podSelector: {}`, deny-all  
 🟥 **10.4** — NetworkPolicies Between Namespaces *(9m41)* — `namespaceSelector`, `ipBlock` ; ⚠️ deux entrées `-` = **OU**, deux clés dans la même entrée = **ET** ; toujours autoriser le port **53**  
